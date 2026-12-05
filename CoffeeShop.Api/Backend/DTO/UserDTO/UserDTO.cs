@@ -11,8 +11,8 @@ public record class UserDTO
     UserRole Role,
     bool IsActive,
     string? PhoneNumber,
-    string? AddressLine,
+    string? Address,
     string? City,
     string? PostalCode,
-    string CountryCode
+    string Country
 );

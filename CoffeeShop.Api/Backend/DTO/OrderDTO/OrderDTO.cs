@@ -13,9 +13,9 @@ public record class OrderDTO
     string RecipientFirstName,
     string RecipientLastName,
     string RecipientPhoneNumber,
-    string ShippingAddressLine,
+    string ShippingAddress,
     string ShippingCity,
     string ShippingPostalCode,
-    string ShippingCountryCode,
+    string ShippingCountry,
     List<OrderItemDTO> Items
 );

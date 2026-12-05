@@ -18,7 +18,7 @@ public class Order
     public required string ShippingAddress {get; set;}
     public required string ShippingCity {get; set;}
     public required string ShippingPostalCode {get; set;}
-    public string ShippingCountryCode {get; private set;} = "Poland";
+    public string ShippingCountry {get; private set;} = "Poland";
     public string? Notes {get; set;}
 
 

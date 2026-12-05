@@ -5,7 +5,7 @@ public record class UpdateUserDTO
     string FirstName,
     string LastName,
     string? PhoneNumber,
-    string? AddressLine,
+    string? Address,
     string? City,
     string? PostalCode
 );
